@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CV – KAOUACH Mohamed Dhiaa</title>
+<style>
+  @page { size: A4; margin: 11mm 13mm; }
+  :root { --ink:#1f1f1f; --soft:#5c5c5c; --rule:#c9c9c9; --accent:#1f4e5f; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:#ececec; color:var(--ink);
+         font:10.4px/1.42 "Segoe UI", Calibri, Arial, sans-serif; }
+  .page { width:210mm; min-height:297mm; margin:14px auto; padding:11mm 13mm; background:#fff;
+          box-shadow:0 1px 6px rgba(0,0,0,.15); }
+  h1 { font:600 23px Georgia, "Times New Roman", serif; margin:0; letter-spacing:.2px; }
+  .role { color:var(--accent); font-weight:600; margin:2px 0 5px; font-size:11px; }
+  .contact { color:var(--soft); font-size:10px; }
+  .contact a { color:inherit; text-decoration:none; }
+  .contact span + span::before { content:" · "; }
+  h2 { font:600 11.5px Georgia, serif; text-transform:uppercase; letter-spacing:.08em; color:var(--accent);
+       border-bottom:1px solid var(--rule); padding-bottom:2px; margin:11px 0 5px; }
+  p { margin:0 0 3px; }
+  .skills { display:grid; grid-template-columns:150px 1fr; gap:1px 10px; }
+  .skills b { font-weight:600; }
+  .job { margin-bottom:6px; }
+  .head { display:flex; justify-content:space-between; gap:10px; font-weight:600; }
+  .head .when { font-weight:400; color:var(--soft); white-space:nowrap; }
+  .tech { color:var(--soft); font-weight:400; }
+  ul { margin:2px 0 0; padding-left:15px; }
+  li { margin-bottom:1.5px; }
+  @media print {
+    body { background:#fff; }
+    .page { margin:0; padding:0; box-shadow:none; width:auto; min-height:0; }
+    h2, .job { break-inside:avoid; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header>
+    <h1>KAOUACH Mohamed Dhiaa</h1>
+    <div class="role">Élève ingénieur en Cybersécurité · Stage PFE de 6 mois, février 2027 · Agent IA de maintenance et de supervision du scraping</div>
+    <div class="contact">
+      <span>+216 93 193 694</span><span><a href="mailto:kaouachd@gmail.com">kaouachd@gmail.com</a></span><span><a href="https://www.linkedin.com/in/dhiaa-kaouach-077abb201/">linkedin.com/in/dhiaa-kaouach</a></span><span><a href="https://github.com/dhiaakch">github.com/dhiaakch</a></span><span><a href="https://tryhackme.com/p/kaouachd">tryhackme.com/p/kaouachd</a></span>
+    </div>
+    <div class="contact" style="margin-top:2px">Langues : arabe (maternelle) · français (C1) · anglais (C1)</div>
+  </header>
+
+  <h2>Profil</h2>
+  <p>Doté d’un esprit analytique, j’automatise la sécurité et la supervision de chaînes de collecte de données, et je mesure leur efficacité, de la détection d’une panne ou d’un comportement suspect jusqu’à sa correction. Je documente chaque résultat, sa méthode et ses limites pour faciliter les décisions des équipes.</p>
+
+  <h2>Compétences techniques</h2>
+  <div class="skills">
+    <b>Données et IA</b><span>LLM (API Gemini), agents IA, Qdrant (base vectorielle), pandas, scikit-learn (détection d’anomalies)</span>
+    <b>Collecte et supervision</b><span>httpx, APScheduler, parsing JSON / CSV / texte, détection de dérive de format, alertes, Prometheus, Grafana, Elastic Stack (Elasticsearch, Kibana), Wazuh</span>
+    <b>Développement et bases</b><span>Python, C, SQL, FastAPI, SQLAlchemy, React, Pytest, MySQL, PostgreSQL, MongoDB</span>
+    <b>DevOps, conteneurs, cloud</b><span>GitLab CI/CD, GitHub Actions, Docker, Kubernetes, Helm, Terraform, Azure</span>
+    <b>AppSec</b><span>SAST (Semgrep, CodeQL), SCA (Trivy), secrets (Gitleaks), DAST (OWASP ZAP, Burp Suite)</span>
+    <b>Vulnérabilités et pentest</b><span>Nessus, Nuclei, Nmap, Metasploit (notions), Aircrack-ng, Scapy</span>
+    <b>Réseaux et systèmes</b><span>Linux, TCP/IP, VLAN, routage, Wireshark, pare-feu, IDS/IPS, WAF, TLS, PKI, RBAC, JWT, HMAC</span>
+  </div>
+
+  <h2>Expérience professionnelle</h2>
+  <div class="job">
+    <div class="head"><span>Stagiaire IA, DevSecOps et Automatisation de la sécurité — Smartovate</span><span class="when">Juin 2026 – Août 2026</span></div>
+    <ul>
+      <li>Conçu ReviewOps, un outil d’analyse automatisée des pull requests intégrant 3 moteurs de sécurité (Semgrep, Trivy, CodeQL), un LLM et le format SARIF dans un workflow CI/CD sous Azure ; blocage des fusions en présence de vulnérabilités critiques.</li>
+      <li>Développé un mécanisme de réduction des faux positifs par classement et déduplication Qdrant ; validé sur 10 pull requests annotées, avec 88,9 % de précision, 72,7 % de rappel et 80 % de F1-score.</li>
+    </ul>
+  </div>
+  <div class="job">
+    <div class="head"><span>Stagiaire Tests d’intrusion et Automatisation de la sécurité — OTechAdvisor</span><span class="when">Juin 2025 – Août 2025</span></div>
+    <ul>
+      <li>Automatisé Nuclei en Python (scans Cron, classement CVE/CVSS, alerte par e-mail) : surveillance continue des vulnérabilités à la place d’audits ponctuels.</li>
+      <li>Développé un tableau de bord (React, FastAPI, MongoDB, JWT) suivant chaque vulnérabilité jusqu’à sa correction ; audits validés sur Juice Shop et DVWA.</li>
+    </ul>
+  </div>
+
+  <h2>Projets clés</h2>
+  <div class="job">
+    <div class="head"><span>CTI Self-Healing — agent IA de maintenance de collecteurs OSINT <span class="tech">(Python, FastAPI, LLM Gemini, SQLAlchemy, APScheduler, Docker)</span></span><span class="when">2026</span></div>
+    <ul>
+      <li>Plateforme de collecte d’IOC (IP, domaines, URLs, hashes) depuis 5 sources OSINT hétérogènes (JSON, CSV, texte) : connecteurs décrits par configuration et non par code, moteur de parsing générique, déduplication, historique première et dernière observation.</li>
+      <li>Supervision de chaque exécution : statut HTTP, latence, limite de requêtes (429), accès refusé, endpoint déplacé, dérive de schéma par empreinte de structure, chute de volume ; alertes dédupliquées et résolues automatiquement au retour à la normale.</li>
+      <li>Agent IA de maintenance (LLM Gemini, repli heuristique sans LLM) : diagnostique la panne à partir de l’erreur et d’un échantillon du payload, propose un correctif de configuration, testé par dry-run sur la source réelle avant approbation humaine, avec retour arrière possible.</li>
+      <li>Garde-fous : liste blanche des clés modifiables, protection anti-SSRF, payload traité comme donnée non fiable (injection de prompt), aucun code généré exécuté. Tableau de bord, 7 tests unitaires, scénario de changement de format simulé de bout en bout.</li>
+    </ul>
+  </div>
+  <div class="job">
+    <div class="head"><span>SafeCloudOps <span class="tech">(Terraform, Kubernetes, Helm, GitLab CI, Prometheus, Grafana)</span></span><span class="when">2026</span></div>
+    <ul>
+      <li>Pipeline CI bloquant (Gitleaks, Semgrep, Trivy sur le code, les dépendances, l’IaC et l’image) : image publiée seulement si tous les contrôles passent, tag égal au SHA du commit.</li>
+      <li>Chart Helm durci (non-root, lecture seule, capabilities supprimées), NetworkPolicy deny-all, RBAC de moindre privilège, alertes Prometheus et Grafana, registre de 10 risques.</li>
+    </ul>
+  </div>
+  <div class="job">
+    <div class="head"><span>InsiderGuard — détection de menaces internes <span class="tech">(Python, scikit-learn, ELK, Docker)</span></span><span class="when">2026</span></div>
+    <ul>
+      <li>Données : 32,7 M de lignes de journaux nettoyées et alignées (5 sources, LDAP, 1 000 utilisateurs), table utilisateur-heure de 1,84 M de lignes et 172 variables, variables à risque de fuite exclues.</li>
+      <li>Évaluation : 5 modèles comparés, découpage stratifié 70/15/15 ; test F1 0,79, précision 0,83, rappel 0,76, AUC-PR 0,84 pour 1,45 % de positifs, soit environ 620 fausses alertes pour 276 000 heures de test ; chaîne Logstash, Elasticsearch, Kibana validée (2 400 fenêtres, 25 alertes).</li>
+    </ul>
+  </div>
+  <div class="job">
+    <div class="head"><span>LogTrace — investigation d’incidents <span class="tech">(Python)</span></span><span class="when">2026</span></div>
+    <ul>
+      <li>Corrélation de journaux VPN, Windows et serveur de fichiers par identifiants de session, graphe et parcours en largeur sur 900 secondes, pour reconstituer le parcours d’un incident ; 7 tests unitaires.</li>
+    </ul>
+  </div>
+
+  <h2>Formation, certifications et engagement</h2>
+  <div class="job">
+    <div class="head"><span>Cycle ingénieur en Télécommunications, option Cybersécurité — ENET’Com, Sfax</span><span class="when">Depuis 2024</span></div>
+    <ul><li>GPA 3,7/4. Enseignements clés : Linux, cloud, DevOps, cryptographie, gestion d’incidents, audit de sécurité.</li></ul>
+  </div>
+  <div class="job">
+    <div class="head"><span>Classes préparatoires en Mathématiques et Physique — ISSAT Mahdia</span><span class="when">2022 – 2024</span></div>
+  </div>
+  <p><b>Certifications :</b> CCNA Switching, Routing and Wireless Essentials (2026) ; CCNA Introduction to Networks (2025)</p>
+  <p><b>Engagement :</b> Responsable Cybersécurité, Google Developer Student Club ENET’Com (2026)</p>
+
+</div>
+</body>
+</html>
